@@ -1,0 +1,26 @@
+[project]
+name = "estudo-agentes-always-on"
+version = "0.1.0"
+description = "Laboratório prático e arquitetural sobre Always-On Agents, Event-Driven Architecture e Durable Execution"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "psycopg[binary,pool]>=3.2.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "langgraph>=0.2.50",
+    "langgraph-checkpoint-postgres>=2.0.0",
+    "temporalio>=1.8.0",
+    "redis>=5.2.0",
+    "kafka-python-ng>=2.2.3",
+    "pika>=1.3.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+    "ruff>=0.8.0",
+]

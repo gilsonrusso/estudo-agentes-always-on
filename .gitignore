@@ -1,0 +1,26 @@
+# Python & uv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Local Lab Databases & Volumes
+*.db
+*.db-journal
+*.db-wal
+*.sqlite3
+.docker-data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
